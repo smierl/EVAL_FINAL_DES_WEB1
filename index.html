@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<!-- Formulario:TextInput V_01 -->
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Santiago Mier Londoño">
+  <meta name="description" content="Catálogo de series con datos en vivo de TVMaze.">
+  <title>TITULO DEL PROYECTO: SeriesFlix</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header><h1>SeriesFlix</h1></header>
+  <main>
+    <p id="estado" role="status"></p>
+    <section id="catalogo" class="grid"></section>
+    <nav id="paginacion" aria-label="Paginación">
+      <button id="anterior" type="button">← Anterior</button>
+      <span id="pagina"></span>
+      <button id="siguiente" type="button">Siguiente →</button>
+    </nav>
+  </main>
+  <footer>Datos: <a href="https://www.tvmaze.com/api" target="_blank" rel="noopener">TVMaze</a></footer>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
